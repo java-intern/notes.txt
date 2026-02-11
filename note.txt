@@ -1,0 +1,5 @@
+TODO:
+- Remove old API key
+- Delete backup file
+
+flag{hulla_kulla}
